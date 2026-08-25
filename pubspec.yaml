@@ -10,7 +10,9 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_scene: ^0.20.0
+  hooks: ^2.0.2
 
+  vector_math: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -18,3 +20,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - flutter_scene_generated/
